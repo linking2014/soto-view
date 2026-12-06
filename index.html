@@ -5,20 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Soto View — Support</title>
   <meta name="description" content="Official support and help page for Soto View, a fast native macOS image and EXIF viewer.">
+  <link rel="icon" type="image/png" href="assets/app-icon-light.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="support">
-  <header class="topbar">
-    <div class="topbar-inner">
+  <div class="topbar-wrap">
+    <header class="topbar">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">S</span>
-        <span>Soto View</span>
+        <picture>
+          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="assets/app-icon-light.png" alt="" width="26" height="26">
+        </picture>
+        <span class="brand-wordmark">Soto View</span>
       </a>
       <div class="topbar-controls">
         <nav class="nav-links" aria-label="Navigation">
           <a href="index.html" aria-current="page" data-i18n="nav.support">支持</a>
           <a href="privacy.html" data-i18n="nav.privacy">隐私政策</a>
         </nav>
+        <span class="topbar-divider" aria-hidden="true"></span>
         <select id="lang-select" class="lang-select" aria-label="Language">
           <option value="zh-Hans">简体中文</option>
           <option value="en">English</option>
@@ -26,18 +31,30 @@
           <option value="ko">한국어</option>
         </select>
       </div>
-    </div>
-  </header>
+    </header>
+  </div>
 
   <main class="container">
     <section class="hero">
-      <div class="eyebrow" data-i18n="support.badge">macOS 原生看图应用</div>
-      <h1 data-i18n="support.title">Soto View 支持与帮助</h1>
-      <p class="lead" data-i18n="support.lead">轻量、原生、本地优先的 macOS 图片浏览与照片信息查看工具。以下是常见使用说明与反馈方式。</p>
+      <picture>
+        <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+        <img class="hero-icon" src="assets/app-icon-light.png" alt="Soto View App Icon" width="68" height="68">
+      </picture>
+      <div class="hero-body">
+        <div class="badge-row">
+          <span class="spec-badge spec-badge--inverted">macOS 14+</span>
+          <span class="spec-badge" data-i18n="support.badge">macOS 原生看图应用</span>
+        </div>
+        <h1 data-i18n="support.title">Soto View 支持与帮助</h1>
+        <p class="lead" data-i18n="support.lead">轻量、原生、本地优先的 macOS 图片浏览与照片信息查看工具。以下是常见使用说明与反馈方式。</p>
+      </div>
     </section>
 
     <section class="card">
-      <h2 data-i18n="support.quickStartTitle">快速上手</h2>
+      <div class="card-header">
+        <span class="icon-badge icon-badge--teal" aria-hidden="true"><span class="hicon hicon--sparkles"></span></span>
+        <h2 data-i18n="support.quickStartTitle">快速上手</h2>
+      </div>
       <ul>
         <li data-i18n="support.quickStart1">通过「文件 → 打开文件夹…」选择一组图片，或直接将图片/文件夹拖入窗口，使用左右方向键或滚轮顺畅浏览。</li>
         <li data-i18n="support.quickStart2">双击图片可在适应窗口与 100% 实际大小之间切换；按 Command-I 打开照片信息面板，查看直方图、EXIF 拍摄参数与拍摄地点地图预览。</li>
@@ -46,12 +63,18 @@
     </section>
 
     <section class="card">
-      <h2 data-i18n="support.permissionsTitle">文件夹访问权限说明</h2>
+      <div class="card-header">
+        <span class="icon-badge icon-badge--blue" aria-hidden="true"><span class="hicon hicon--folder"></span></span>
+        <h2 data-i18n="support.permissionsTitle">文件夹访问权限说明</h2>
+      </div>
       <p data-i18n="support.permissionsBody">Soto View 运行在 macOS 应用沙盒内。从访达单独打开一张图片时，可浏览的范围取决于该目录的访问权限；若提示需要授权，只需点击“打开所在文件夹…”并确认一次，应用便会记住该目录（及其子目录）的访问权限，后续打开无需重复授权。</p>
     </section>
 
     <section class="card">
-      <h2 data-i18n="support.rawTitle">RAW 预览、编辑保存与导出</h2>
+      <div class="card-header">
+        <span class="icon-badge icon-badge--indigo" aria-hidden="true"><span class="hicon hicon--camera"></span></span>
+        <h2 data-i18n="support.rawTitle">RAW 预览、编辑保存与导出</h2>
+      </div>
       <ul>
         <li data-i18n="support.raw1">RAW 预览默认关闭，可在「显示 → 允许浏览 RAW 文件」或设置中开启；按 J 键可在相机内嵌预览与 RAW 显影之间切换。</li>
         <li data-i18n="support.raw2">旋转或翻转图片后，按 Command-S 保存修改（JPEG/HEIC 等优先无损更新 EXIF 方向，PNG/WebP 等自动重编码保存）；如需保留原文件，可使用「文件 → 导出…」（Shift-Command-S）另存为 JPEG、PNG、HEIC、WebP 或 TIFF。</li>
@@ -59,12 +82,18 @@
     </section>
 
     <section class="card">
-      <h2 data-i18n="support.cacheTitle">清除缓存与最近项目</h2>
+      <div class="card-header">
+        <span class="icon-badge icon-badge--graphite" aria-hidden="true"><span class="hicon hicon--settings"></span></span>
+        <h2 data-i18n="support.cacheTitle">清除缓存与最近项目</h2>
+      </div>
       <p data-i18n="support.cacheBody">你可以在「设置 → 行为 → 缩略图磁盘缓存」中一键清除本地缩略图缓存，也可以在「文件 → 打开最近使用 → 清除菜单」中清除最近打开记录。</p>
     </section>
 
     <section class="card">
-      <h2 data-i18n="support.contactTitle">联系支持与问题反馈</h2>
+      <div class="card-header">
+        <span class="icon-badge icon-badge--emerald" aria-hidden="true"><span class="hicon hicon--info"></span></span>
+        <h2 data-i18n="support.contactTitle">联系支持与问题反馈</h2>
+      </div>
       <p data-i18n="support.contactLead">如遇到异常或有功能建议，欢迎发邮件联系我们。反馈时附带以下信息能帮助我们更快定位问题：</p>
       <ul>
         <li data-i18n="support.contactItem1">macOS 版本与 Soto View 版本号（可在「关于」中查看）</li>
@@ -72,14 +101,17 @@
         <li data-i18n="support.contactItem3">简要复现步骤（如附带示例图片，发送前请确认图片及 GPS 定位信息适合分享）</li>
       </ul>
       <div class="cta-row">
-        <a class="button" href="mailto:linking.dev@outlook.com?subject=Soto%20View%20Support" data-i18n="support.contactButton">发送支持邮件</a>
+        <a class="button" href="mailto:linking.dev@outlook.com?subject=Soto%20View%20Support">
+          <span class="hicon hicon--link" aria-hidden="true"></span>
+          <span data-i18n="support.contactButton">发送支持邮件</span>
+        </a>
         <span class="meta"><a href="mailto:linking.dev@outlook.com">linking.dev@outlook.com</a></span>
       </div>
     </section>
   </main>
 
   <footer>
-    <span data-i18n="footer.rights">Copyright © 2026 Soto View. All rights reserved.</span>
+    <span>Copyright © <span class="mono-num">2026</span> <span class="brand-wordmark">Soto View</span>. All rights reserved.</span>
     <nav>
       <a href="privacy.html" data-i18n="nav.privacy">隐私政策</a>
       <a href="mailto:linking.dev@outlook.com" data-i18n="footer.contact">联系支持</a>
