@@ -10,6 +10,7 @@
       "nav.privacy": "隐私政策",
       "lang.label": "语言",
       "footer.rights": "Copyright © 2026 Soto View. All rights reserved.",
+      "footer.credits": "截图作品署名",
       "footer.contact": "联系支持",
 
       "support.badge": "macOS 原生看图应用",
@@ -64,6 +65,7 @@
       "nav.privacy": "Privacy Policy",
       "lang.label": "Language",
       "footer.rights": "Copyright © 2026 Soto View. All rights reserved.",
+      "footer.credits": "Screenshot artwork credits",
       "footer.contact": "Contact Support",
 
       "support.badge": "Native macOS Image Viewer",
@@ -118,6 +120,7 @@
       "nav.privacy": "プライバシーポリシー",
       "lang.label": "言語",
       "footer.rights": "Copyright © 2026 Soto View. All rights reserved.",
+      "footer.credits": "スクリーンショットの作品クレジット",
       "footer.contact": "サポートに連絡",
 
       "support.badge": "ネイティブ macOS 画像ビューア",
@@ -172,6 +175,7 @@
       "nav.privacy": "개인정보 처리방침",
       "lang.label": "언어",
       "footer.rights": "Copyright © 2026 Soto View. All rights reserved.",
+      "footer.credits": "스크린샷 작품 출처",
       "footer.contact": "지원 문의",
 
       "support.badge": "네이티브 macOS 이미지 뷰어",
