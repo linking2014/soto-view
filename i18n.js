@@ -34,9 +34,9 @@
       "support.contactItem3": "简要复现步骤（如附带示例图片，发送前请确认图片及 GPS 定位信息适合分享）",
       "support.contactButton": "发送支持邮件",
 
-      "privacy.badge": "本地优先 · 无数据收集",
+      "privacy.badge": "照片在本机处理",
       "privacy.title": "Soto View 隐私政策",
-      "privacy.lead": "Soto View 是一款完全运行在您 Mac 本地的图片浏览工具，不设账号系统，不含广告，也不收集或上传您的照片与使用数据。",
+      "privacy.lead": "Soto View 在您的 Mac 上处理照片，无需注册 Soto View 账号。开发者不会通过 App 收集您的照片、拍摄坐标或使用记录。",
       "privacy.pill1Title": "不收集个人数据",
       "privacy.pill1Body": "无开发者服务器、无统计分析 SDK、无广告追踪。",
       "privacy.pill2Title": "照片完全本地处理",
@@ -44,18 +44,19 @@
       "privacy.pill3Title": "由你掌控数据",
       "privacy.pill3Body": "随时可在应用内清除缩略图缓存与最近使用记录。",
       "privacy.localTitle": "1. 本地读取与存储的数据",
-      "privacy.localBody": "Soto View 仅在您的 Mac 上读取您主动打开的图片、文件夹及照片自带的元数据（如 EXIF、分辨率与色彩配置），并在本地保存您的偏好设置、最近打开项目、已授权目录书签以及缩略图磁盘缓存。这些数据始终留在您的设备中，不会上传给开发者或任何第三方。",
+      "privacy.localBody": "Soto View 读取您选择打开的图片、文件夹和照片元数据，例如 EXIF、尺寸与色彩配置。偏好设置、最近打开的项目、用于记住文件夹访问权限的书签和缩略图缓存保存在您的 Mac 上。",
       "privacy.externalTitle": "2. 由您主动触发的系统与外部操作",
-      "privacy.external1": "拍摄地点地图预览与跳转：当照片包含 GPS 坐标且您打开照片信息面板时，系统 MapKit 组件会加载该位置的地图预览；当您点击位置按钮或地图卡片时，应用会将照片中的经纬度交给 Apple 地图打开。",
+      "privacy.external1": "打开带有 GPS 坐标的照片信息面板时，Apple 地图服务会使用照片中的坐标加载地图预览。点击地图卡片或位置按钮还会在 Apple 地图中打开该地点。",
       "privacy.external2": "打开方式、共享与隔空投送：当您通过「打开方式」、「共享…」或 AirDrop 分享图片时，您选定的目标应用或系统服务会获得相应图片文件。",
       "privacy.external3": "文件修改与删除：旋转或翻转图片后选择保存会更新原文件；执行重命名或移到废纸篓会对您选定的本地文件进行相应操作。",
+      "privacy.purchaseBody": "7 天免费试用、Pro 一次性购买与恢复购买由 Apple 通过 StoreKit 处理。Soto View 在本机读取 Apple 验证的交易信息，包括购买日期和授权状态，用于计算试用期限和解锁 Pro。App 在本机缓存 Pro 状态与购买日期，并在钥匙串和本地偏好设置中记录最近一次试用时间校验的日期。开发者不会通过 App 收到这些记录或您的付款资料。",
       "privacy.controlTitle": "3. 数据清理与权限控制",
       "privacy.controlBody": "您可以在「设置 → 行为」中清除缩略图磁盘缓存，在「文件 → 打开最近使用 → 清除菜单」中清除最近项目，或通过 macOS「系统设置 → 隐私与安全性 → 文件与文件夹」随时管理或撤销目录访问权限。",
       "privacy.emailTitle": "4. 支持邮件",
-      "privacy.emailBody": "当您主动通过外部邮件客户端向我们发送支持邮件时，我们会收到您的发件邮箱、邮件正文及您自行添加的附件，且仅用于回复咨询与排查问题。发送示例照片前，请确认其中不含您不愿分享的个人或位置信息。",
+      "privacy.emailBody": "如果您通过邮件联系支持，我们会收到发件邮箱、邮件正文和您添加的附件，仅用于回复咨询和排查问题。请在发送示例照片前检查其中的个人信息和拍摄位置。您可以随时回复原邮件，申请删除我们收到的邮件及附件。",
       "privacy.contactTitle": "5. 联系我们",
       "privacy.contactBody": "如对本隐私政策有任何疑问，请通过邮件联系：",
-      "privacy.updated": "最后更新：2026 年 12 月"
+      "privacy.updated": "最后更新于 2026 年 12 月 8 日"
     },
 
     "en": {
@@ -89,9 +90,9 @@
       "support.contactItem3": "Steps to reproduce (if attaching a sample image, please check that the photo and GPS metadata are safe to share)",
       "support.contactButton": "Email Support",
 
-      "privacy.badge": "Local-First · Zero Data Collection",
+      "privacy.badge": "On-device photo processing",
       "privacy.title": "Soto View Privacy Policy",
-      "privacy.lead": "Soto View runs locally on your Mac. It requires no account, contains no ads or analytics, and never uploads your photos or usage data.",
+      "privacy.lead": "Soto View processes photos on your Mac. You do not need a Soto View account. The developer does not collect your photos, their location coordinates, or your usage history through the app.",
       "privacy.pill1Title": "No Data Collected",
       "privacy.pill1Body": "No developer servers, no analytics SDKs, no tracking or ad identifiers.",
       "privacy.pill2Title": "100% Local Processing",
@@ -99,18 +100,19 @@
       "privacy.pill3Title": "Full User Control",
       "privacy.pill3Body": "Clear thumbnail caches, recent items, and folder permissions anytime.",
       "privacy.localTitle": "1. Data Read and Stored Locally",
-      "privacy.localBody": "Soto View reads only the images, folders, and embedded photo metadata (such as EXIF, dimensions, and color profiles) that you choose to open on your Mac. Preferences, recent items, security-scoped folder bookmarks, and thumbnail caches are stored solely on your device and are never transmitted to the developer or third parties.",
+      "privacy.localBody": "Soto View reads the images and folders you choose to open, including photo metadata such as EXIF, dimensions, and color profiles. Your Mac stores your preferences, recent items, bookmarks for folders you have authorized, and cached thumbnails.",
       "privacy.externalTitle": "2. User-Initiated System & External Actions",
-      "privacy.external1": "Location Map Preview & Apple Maps: When a photo contains GPS coordinates and you open Photo Info, Apple’s MapKit displays a map preview. Clicking the location button or map card hands those coordinates to Apple Maps.",
+      "privacy.external1": "When you open Photo Info for a photo with GPS coordinates, Apple’s map service uses those coordinates to load the map preview. Clicking the map or location button opens the same place in Apple Maps.",
       "privacy.external2": "Open With, Share Sheet & AirDrop: When you use Open With, Share…, or AirDrop, the selected file is passed to the app or system service you choose.",
       "privacy.external3": "File Edits & Deletion: Saving a rotation or flip updates the original file; renaming or moving to Trash modifies or moves the selected local file.",
+      "privacy.purchaseBody": "Apple handles the 7-day free trial, one-time Pro purchase, and purchase restoration through StoreKit. On your Mac, Soto View reads Apple-verified transaction details, including the purchase date and entitlement status, to calculate the trial period and unlock Pro. It caches Pro status and the purchase date locally and records the last trial time check in Keychain and local preferences. The developer does not receive these records or your payment details through the app.",
       "privacy.controlTitle": "3. Managing & Clearing Your Data",
       "privacy.controlBody": "You can clear the thumbnail disk cache in Settings → Behavior, clear recent items in File → Open Recent → Clear Menu, and manage or revoke folder permissions anytime in macOS System Settings → Privacy & Security → Files & Folders.",
       "privacy.emailTitle": "4. Support Emails",
-      "privacy.emailBody": "If you choose to email us for support using your mail app, we receive your email address, message content, and any attachments you include solely to respond and troubleshoot your issue. Please review any photos or location metadata before attaching them.",
+      "privacy.emailBody": "If you email support, we receive your email address, message, and any attachments you send. We use them only to respond and troubleshoot. Before attaching a photo, check it for personal information and location metadata. You can reply to the original email at any time to request deletion of your support correspondence and attachments.",
       "privacy.contactTitle": "5. Contact",
       "privacy.contactBody": "If you have questions about this Privacy Policy, please contact us at:",
-      "privacy.updated": "Last updated: December 2026"
+      "privacy.updated": "Last updated December 8, 2026"
     },
 
     "ja": {
@@ -144,9 +146,9 @@
       "support.contactItem3": "再現手順（サンプル画像を添付される場合は、写真や位置情報を共有して問題ないか事前にご確認ください）",
       "support.contactButton": "サポートへメールを送る",
 
-      "privacy.badge": "ローカル完結 · データ収集なし",
+      "privacy.badge": "写真は Mac 上で処理",
       "privacy.title": "Soto View プライバシーポリシー",
-      "privacy.lead": "Soto View はお客様の Mac 上でローカルに動作します。アカウント登録や広告、解析機能はなく、写真や利用データを外部へ送信しません。",
+      "privacy.lead": "Soto View は Mac 上で写真を処理します。Soto View のアカウント登録は不要です。開発者がアプリを通じて写真、撮影地点の座標、利用履歴を収集することはありません。",
       "privacy.pill1Title": "個人データを収集しません",
       "privacy.pill1Body": "開発者サーバー、解析 SDK、広告トラッキングは一切使用しません。",
       "privacy.pill2Title": "処理はすべて Mac 内で完結",
@@ -154,18 +156,19 @@
       "privacy.pill3Title": "管理はいつでも可能",
       "privacy.pill3Body": "キャッシュ、履歴、フォルダアクセス権限をいつでも消去・変更できます。",
       "privacy.localTitle": "1. ローカルで読み取り・保存されるデータ",
-      "privacy.localBody": "Soto View は、お客様が Mac 上で開いた画像・フォルダおよび写真内のメタデータ（EXIF、解像度、カラープロファイル等）のみを読み取ります。設定、最近使った項目、許可済みフォルダのブックマーク、サムネイルキャッシュはすべてお客様のデバイス内にのみ保存され、開発者や第三者へ送信されることはありません。",
+      "privacy.localBody": "Soto View は、選択して開いた画像やフォルダと、EXIF、画像サイズ、カラープロファイルなどのメタデータを読み取ります。設定、最近開いた項目、アクセスを許可したフォルダのブックマーク、サムネイルのキャッシュは Mac 上に保存されます。",
       "privacy.externalTitle": "2. お客様の操作によって実行されるシステム・外部連携",
-      "privacy.external1": "撮影場所のマッププレビューと Apple マップ：写真に GPS 座標が含まれており写真情報を開いた場合、Apple の MapKit により地図プレビューが表示されます。場所ボタンやマップカードをクリックすると、緯度・経度が Apple マップに渡されます。",
+      "privacy.external1": "GPS 座標を含む写真の情報パネルを開くと、Apple の地図サービスが写真の座標を使って地図のプレビューを表示します。地図または位置ボタンをクリックすると、Apple マップでその場所が開きます。",
       "privacy.external2": "このアプリケーションで開く・共有・AirDrop：共有機能や他アプリで開く機能を使用した場合、選択された画像ファイルが指定したアプリまたはシステムサービスに渡されます。",
       "privacy.external3": "ファイルの保存と削除：回転・反転後の保存は元ファイルを更新し、名称変更やゴミ箱への移動は選択したローカルファイルに対して実行されます。",
+      "privacy.purchaseBody": "7 日間の無料体験、Pro の買い切り購入、購入の復元は、Apple が StoreKit を通じて処理します。Soto View は Mac 上で購入日や利用資格など、Apple が検証した取引情報を読み取り、体験期間の計算と Pro の有効化に使います。Pro の状態と購入日は Mac に保存し、体験期間の計算に使う最終確認日時はキーチェーンとローカル設定に記録します。開発者がアプリを通じてこれらの記録やお支払い情報を受け取ることはありません。",
       "privacy.controlTitle": "3. データの消去と権限管理",
       "privacy.controlBody": "サムネイルキャッシュは「設定 → 動作」から、最近使った項目は「ファイル → 最近使った項目を開く → メニューを消去」から削除できます。フォルダのアクセス権限は macOS の「システム設定 → プライバシーとセキュリティ → ファイルおよびフォルダ」からいつでも管理できます。",
       "privacy.emailTitle": "4. サポートメール",
-      "privacy.emailBody": "外部メールアプリからサポート宛にメールをお送りいただいた場合、送信元メールアドレス、本文、および添付ファイルはお問い合わせへの返信と問題調査の目的にのみ使用します。写真を添付される際は、個人情報や位置情報が含まれていないかご確認ください。",
+      "privacy.emailBody": "メールでお問い合わせいただくと、送信元のメールアドレス、本文、添付ファイルを受け取ります。これらは返信と問題の調査にのみ使用します。写真を添付する前に、個人情報や撮影位置が含まれていないかご確認ください。元のメールに返信することで、いつでもお問い合わせメールと添付ファイルの削除を依頼できます。",
       "privacy.contactTitle": "5. お問い合わせ先",
       "privacy.contactBody": "本プライバシーポリシーに関するお問い合わせは、以下のメールアドレスまでご連絡ください：",
-      "privacy.updated": "最終更新：2026 年 12 月"
+      "privacy.updated": "最終更新日 2026年12月8日"
     },
 
     "ko": {
@@ -199,9 +202,9 @@
       "support.contactItem3": "재현 방법(샘플 이미지를 첨부할 경우 사진과 GPS 위치 정보를 공유해도 괜찮은지 먼저 확인해 주세요)",
       "support.contactButton": "지원 이메일 보내기",
 
-      "privacy.badge": "로컬 우선 · 데이터 수집 없음",
+      "privacy.badge": "Mac에서 사진 처리",
       "privacy.title": "Soto View 개인정보 처리방침",
-      "privacy.lead": "Soto View는 사용자의 Mac에서 완전히 로컬로 동작합니다. 계정이 필요 없고 광고나 분석 도구가 없으며 사진이나 사용 데이터를 외부로 전송하지 않습니다.",
+      "privacy.lead": "Soto View는 Mac에서 사진을 처리하며 회원 가입이 필요하지 않습니다. 개발자는 앱을 통해 사진, 촬영 위치 좌표 또는 사용 기록을 수집하지 않습니다.",
       "privacy.pill1Title": "개인 데이터 미수집",
       "privacy.pill1Body": "개발자 서버, 분석 SDK, 광고 추적 식별자를 사용하지 않습니다.",
       "privacy.pill2Title": "100% 로컬 처리",
@@ -209,18 +212,19 @@
       "privacy.pill3Title": "사용자 직접 제어",
       "privacy.pill3Body": "언제든지 축소판 캐시, 최근 항목 및 폴더 권한을 삭제하거나 관리할 수 있습니다.",
       "privacy.localTitle": "1. 로컬에서 읽고 저장하는 데이터",
-      "privacy.localBody": "Soto View는 사용자가 Mac에서 직접 연 이미지, 폴더 및 사진 내 메타데이터(EXIF, 해상도, 색상 프로파일 등)만 읽습니다. 환경설정, 최근 항목, 보안 범위 폴더 북마크, 축소판 디스크 캐시는 사용자의 기기에만 저장되며 개발자나 제3자에게 전송되지 않습니다.",
+      "privacy.localBody": "Soto View는 사용자가 선택한 이미지와 폴더를 열고 EXIF, 이미지 크기, 색상 프로파일 등의 메타데이터를 읽습니다. 설정, 최근에 연 항목, 접근을 허용한 폴더의 책갈피, 축소판 캐시는 Mac에 저장됩니다.",
       "privacy.externalTitle": "2. 사용자 요청에 따른 시스템 및 외부 동작",
-      "privacy.external1": "촬영 위치 지도 미리보기 및 Apple 지도: 사진에 GPS 좌표가 포함되어 있고 사진 정보 패널을 열면 Apple MapKit이 지도 미리보기를 표시합니다. 위치 버튼이나 지도 카드를 클릭하면 해당 좌표가 Apple 지도로 전달됩니다.",
+      "privacy.external1": "GPS 좌표가 포함된 사진의 정보 패널을 열면 Apple 지도 서비스가 사진의 좌표를 사용해 지도 미리보기를 표시합니다. 지도나 위치 버튼을 클릭하면 Apple 지도에서 해당 장소가 열립니다.",
       "privacy.external2": "다음으로 열기, 공유 및 AirDrop: 「다음으로 열기」, 「공유…」 또는 AirDrop을 사용할 때 선택한 이미지 파일이 사용자가 지정한 앱이나 시스템 서비스로 전달됩니다.",
       "privacy.external3": "파일 수정 및 삭제: 회전 또는 뒤집기 후 저장하면 원본 파일이 업데이트되며, 이름 변경 또는 휴지통으로 이동은 선택한 로컬 파일에 적용됩니다.",
+      "privacy.purchaseBody": "7일 무료 체험, Pro 일회성 구매 및 구매 복원은 Apple이 StoreKit을 통해 처리합니다. Soto View는 Mac에서 Apple이 검증한 구매 날짜와 이용 권한을 읽어 체험 기간을 계산하고 Pro 기능을 활성화합니다. Pro 이용 상태와 구매 날짜는 Mac에 저장하고, 체험 기간을 마지막으로 확인한 시각은 키체인과 로컬 설정에 기록합니다. 개발자는 앱을 통해 이 기록이나 결제 정보를 받지 않습니다.",
       "privacy.controlTitle": "3. 데이터 정리 및 권한 관리",
       "privacy.controlBody": "「설정 → 동작」에서 축소판 디스크 캐시를 지우고 「파일 → 최근 사용 항목 열기 → 메뉴 지우기」에서 최근 항목을 삭제할 수 있습니다. 폴더 접근 권한은 macOS 「시스템 설정 → 개인정보 보호 및 보안 → 파일 및 폴더」에서 언제든 관리하거나 철회할 수 있습니다.",
       "privacy.emailTitle": "4. 지원 이메일",
-      "privacy.emailBody": "외부 메일 앱을 통해 지원 문의를 보내실 경우 발신자 이메일 주소, 본문 및 직접 첨부한 파일이 전달되며 이는 문의 답변과 문제 해결 목적으로만 사용됩니다. 사진을 첨부하기 전에 공유하고 싶지 않은 개인정보나 위치 정보가 포함되어 있지 않은지 확인해 주세요.",
+      "privacy.emailBody": "이메일로 문의하시면 보낸 사람의 이메일 주소, 본문 및 첨부 파일을 받습니다. 이 정보는 답변과 문제 해결에만 사용합니다. 사진을 첨부하기 전에 개인정보나 촬영 위치가 포함되어 있는지 확인해 주세요. 언제든지 기존 문의 메일에 회신하여 문의 메일과 첨부 파일의 삭제를 요청할 수 있습니다.",
       "privacy.contactTitle": "5. 문의처",
       "privacy.contactBody": "개인정보 처리방침에 대한 문의는 아래 이메일로 연락해 주세요:",
-      "privacy.updated": "최종 업데이트: 2026년 12월"
+      "privacy.updated": "최종 업데이트 2026년 12월 8일"
     }
   };
 

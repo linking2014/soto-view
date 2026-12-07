@@ -43,10 +43,10 @@
       <div class="hero-body">
         <div class="badge-row">
           <span class="spec-badge spec-badge--inverted">LOCAL-FIRST</span>
-          <span class="spec-badge" data-i18n="privacy.badge">本地优先 · 无数据收集</span>
+          <span class="spec-badge" data-i18n="privacy.badge">照片在本机处理</span>
         </div>
         <h1 data-i18n="privacy.title">Soto View 隐私政策</h1>
-        <p class="lead" data-i18n="privacy.lead">Soto View 是一款完全运行在您 Mac 本地的图片浏览工具，不设账号系统，不含广告，也不收集或上传您的照片与使用数据。</p>
+        <p class="lead" data-i18n="privacy.lead">Soto View 在您的 Mac 上处理照片，无需注册 Soto View 账号。开发者不会通过 App 收集您的照片、拍摄坐标或使用记录。</p>
       </div>
     </section>
 
@@ -79,7 +79,7 @@
         <span class="icon-badge icon-badge--indigo" aria-hidden="true"><span class="hicon hicon--disk"></span></span>
         <h2 data-i18n="privacy.localTitle">1. 本地读取与存储的数据</h2>
       </div>
-      <p data-i18n="privacy.localBody">Soto View 仅在您的 Mac 上读取您主动打开的图片、文件夹及照片自带的元数据（如 EXIF、分辨率与色彩配置），并在本地保存您的偏好设置、最近打开项目、已授权目录书签以及缩略图磁盘缓存。这些数据始终留在您的设备中，不会上传给开发者或任何第三方。</p>
+      <p data-i18n="privacy.localBody">Soto View 读取您选择打开的图片、文件夹和照片元数据，例如 EXIF、尺寸与色彩配置。偏好设置、最近打开的项目、用于记住文件夹访问权限的书签和缩略图缓存保存在您的 Mac 上。</p>
     </section>
 
     <section class="card">
@@ -88,9 +88,10 @@
         <h2 data-i18n="privacy.externalTitle">2. 由您主动触发的系统与外部操作</h2>
       </div>
       <ul>
-        <li data-i18n="privacy.external1">拍摄地点地图预览与跳转：当照片包含 GPS 坐标且您打开照片信息面板时，系统 MapKit 组件会加载该位置的地图预览；当您点击位置按钮或地图卡片时，应用会将照片中的经纬度交给 Apple 地图打开。</li>
+        <li data-i18n="privacy.external1">打开带有 GPS 坐标的照片信息面板时，Apple 地图服务会使用照片中的坐标加载地图预览。点击地图卡片或位置按钮还会在 Apple 地图中打开该地点。</li>
         <li data-i18n="privacy.external2">打开方式、共享与隔空投送：当您通过「打开方式」、「共享…」或 AirDrop 分享图片时，您选定的目标应用或系统服务会获得相应图片文件。</li>
         <li data-i18n="privacy.external3">文件修改与删除：旋转或翻转图片后选择保存会更新原文件；执行重命名或移到废纸篓会对您选定的本地文件进行相应操作。</li>
+        <li data-i18n="privacy.purchaseBody">7 天免费试用、Pro 一次性购买与恢复购买由 Apple 通过 StoreKit 处理。Soto View 在本机读取 Apple 验证的交易信息，包括购买日期和授权状态，用于计算试用期限和解锁 Pro。App 在本机缓存 Pro 状态与购买日期，并在钥匙串和本地偏好设置中记录最近一次试用时间校验的日期。开发者不会通过 App 收到这些记录或您的付款资料。</li>
       </ul>
     </section>
 
@@ -107,7 +108,7 @@
         <span class="icon-badge icon-badge--blue" aria-hidden="true"><span class="hicon hicon--info"></span></span>
         <h2 data-i18n="privacy.emailTitle">4. 支持邮件</h2>
       </div>
-      <p data-i18n="privacy.emailBody">当您主动通过外部邮件客户端向我们发送支持邮件时，我们会收到您的发件邮箱、邮件正文及您自行添加的附件，且仅用于回复咨询与排查问题。发送示例照片前，请确认其中不含您不愿分享的个人或位置信息。</p>
+      <p data-i18n="privacy.emailBody">如果您通过邮件联系支持，我们会收到发件邮箱、邮件正文和您添加的附件，仅用于回复咨询和排查问题。请在发送示例照片前检查其中的个人信息和拍摄位置。您可以随时回复原邮件，申请删除我们收到的邮件及附件。</p>
     </section>
 
     <section class="card">
@@ -119,7 +120,7 @@
         <span data-i18n="privacy.contactBody">如对本隐私政策有任何疑问，请通过邮件联系：</span>
         <a href="mailto:linking.dev@outlook.com">linking.dev@outlook.com</a>
       </p>
-      <p class="meta" data-i18n="privacy.updated">最后更新：2026 年 12 月</p>
+      <p class="meta" data-i18n="privacy.updated">最后更新于 2026 年 12 月 8 日</p>
     </section>
   </main>
 
@@ -131,6 +132,6 @@
     </nav>
   </footer>
 
-  <script src="i18n.js"></script>
+  <script src="i18n.js?v=20261208"></script>
 </body>
 </html>
